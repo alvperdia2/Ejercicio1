@@ -1,5 +1,5 @@
 
-/**mi nombre y apellidos */
+/**Álvaro Pérez Díaz*/
 
 package us.dit;
 
